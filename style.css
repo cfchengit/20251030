@@ -1,0 +1,29 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  /* 使用 Flexbox 讓內容垂直和水平置中 */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background-color: #f0f0f0; /* 背景色，方便檢視 */
+}
+
+/* p5.js 畫布的容器 */
+main {
+  /* 確保畫布顯示為區塊元素 */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 20px; /* 畫布與按鈕之間的間距 */
+}
+
+/* 按鈕的容器 */
+.button-container {
+  display: grid;
+  /* 建立兩欄，每欄等寬 */
+  grid-template-columns: 1fr 1fr;
+  /* 按鈕之間的間距 */
+  gap: 10px;
+}
